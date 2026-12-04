@@ -4,9 +4,9 @@
 
 **Driving**. A 2019 Kia Sportage with 100,000 miles.
 
-**Editing.** This month, I'm participating in the [Asia-Oceania Destubathon](https://en.wikipedia.org/wiki/Wikipedia:The_Asia-Oceania_Destubathon) and the [Unreferenced Articles November 2026 Backlog Drive](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Unreferenced_articles/Backlog_drives/November_2026). Last month, I took part in the [October 2026 Good Article Nomination Backlog Drive](https://en.wikipedia.org/wiki/Wikipedia:Good_articles/GAN_Backlog_Drives/October_2026) and completed thirty reviews. Overall, that drive was a big success, with me learning that I really enjoy doing reviews and the backlog of reviews shrinking to 774 from a peak of 1,040.
+**Editing.** This month, I'm working to organize a [Wikipedia Day](https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Day) event in Boston and set up a [recurring series of meetups](https://en.wikipedia.org/wiki/Wikipedia:Meetup/Boston) for New England Wikimedians. Last month, I expanded almost 100 articles as part of the [Asia-Oceania Destubathon](https://en.wikipedia.org/wiki/Wikipedia:The_Asia-Oceania_Destubathon), which was a lot of fun! I got to learn about a ton of interesting places and a lot of Hawaiian political drama.
 
-**Exercising**. Climbing at [Central Rock Gym](https://centralrockgym.com/) and going on long walks through the city. I'm down to ~280 pounds from when I started climbing at 332, so it's been life-changing.
+**Exercising**. Climbing at [Central Rock Gym](https://centralrockgym.com/) and going on long walks through the city. I'm down to ~270 pounds from when I started climbing at 332, so it's been life-changing.
 
 **Listening.** My coworkers have fantastic music taste and have been putting me onto some great stuff, like MUNA's "[Big Stick](https://www.youtube.com/watch?v=GkWO2WO26yo)," Zach Bryan's "[Robot Killed the Working Man](https://www.youtube.com/watch?v=Izd-iRmYYGY)," and Daisy Grenade's "[Emily](https://www.youtube.com/watch?v=RlIAg1lHN4g)."
 
