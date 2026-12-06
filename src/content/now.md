@@ -1,4 +1,4 @@
-### What I'm doing now (November 2026)
+### What I'm doing now (December 2026)
 
 **Working.** I'm the Director of Education at Lumos Debate, where I supervise our Boston-area classes, train our instructors, and run monthly tournaments. I am also a freelance speech & debate coach at national circuit competitions, primarily for the American Heritage School in Florida, and edit the Big Questions and Public Forum briefs for Champion Briefs.
 
@@ -18,6 +18,6 @@
 
 **Reading.** I'm currently reading Jesse Ball's [*The Repeat Room*](https://www.goodreads.com/book/show/205673381-the-repeat-room). Just finished Nicholas Binge's [*Ascension*](https://www.goodreads.com/book/show/61813107-ascension).
 
-**Watching.** I just finished catching up on [*Slow Horses*](https://en.wikipedia.org/wiki/Slow_Horses) and started [*Minimum Wage*](https://en.wikipedia.org/wiki/Minimum_Wage_(TV_series)) (both are great!), and I'm always drowning in my [Letterboxd watchlist backlog](https://letterboxd.com/ThadeusOfNaz/watchlist/).
+**Watching.** For the last month, I've been binging *[Taskmaster](https://www.youtube.com/@Taskmaster)*, which has over three hundred episodes available for free on YouTube. Once that's done, I plan to finally get around to [*Mr. Robot*](https://en.wikipedia.org/wiki/Mr._Robot). Plus, I'm always drowning in my [Letterboxd watchlist backlog](https://letterboxd.com/ThadeusOfNaz/watchlist/).
 
 This is a [now page](https://nownownow.com/about). If you have your own website, you should make one too.
